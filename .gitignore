@@ -1,0 +1,17 @@
+﻿# Node / React
+node_modules/
+build/
+dist/
+.cache/
+npm-debug.log
+yarn-error.log
+.env
+.DS_Store
+
+# large zip/artifacts
+*.zip
+*.tar.gz
+
+# editors
+.vscode/
+.idea/
