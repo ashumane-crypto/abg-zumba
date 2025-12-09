@@ -139,7 +139,7 @@ function Contact() {
                 <div className="icon"><FaEnvelope /></div>
                 <div>
                   <h4>Email Us</h4>
-                  <p>info@abgzumba.com</p>
+                  <p>ash.gavade23@gmail.com</p>
                   <small>We reply within 24 hours</small>
                 </div>
               </div>
@@ -156,7 +156,7 @@ function Contact() {
                 <div className="icon">⏰</div>
                 <div>
                   <h4>Class Hours</h4>
-                  <p>Mon–Sun</p>
+                  <p>Mon–Sat</p>
                   <small>6 AM – 9 PM</small>
                 </div>
               </div>
